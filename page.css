@@ -1,0 +1,8 @@
+body{margin:0;background:#fffcf4;color:#2b1210;font:17px/1.7 system-ui,sans-serif}
+main{max-width:40rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+h1{font-size:2rem;line-height:1.25;margin:0 0 .25rem}
+h2{font-size:1.2rem;margin:2rem 0 .25rem}
+p,ul,ol{margin:.5rem 0}
+a{color:#0d5c69}
+hr{border:0;border-top:1px solid #2b121033;margin:3.5rem 0}
+@media(prefers-color-scheme:dark){body{background:#101c20;color:#f4eee0}a{color:#7fd0dc}hr{border-color:#f4eee033}}
