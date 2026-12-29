@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>My Sana: تأكيد الإيميل · Email confirmation</title>
+<link rel="stylesheet" href="page.css">
+</head>
+<body>
+<main>
+<div id="confirmed">
+<h1>الإيميل اتأكد ✓</h1>
+<p>حسابك في My Sana جاهز. افتح التطبيق وسجّل الدخول بالإيميل وكلمة السر.</p>
+<hr>
+<div lang="en" dir="ltr">
+<h1>Your email is confirmed ✓</h1>
+<p>Your My Sana account is ready. Open the app and sign in with your email and password.</p>
+</div>
+</div>
+<div id="failed" hidden>
+<h1>اللينك ده مبقاش شغال</h1>
+<p>ممكن يكون قديم أو اتفتح قبل كده. جرّب الأول تسجّل الدخول من التطبيق، لأن الإيميل ممكن يكون اتأكد خلاص. لو منفعش، اضغط «تواصل مع المطور» في صفحة الدخول.</p>
+<hr>
+<div lang="en" dir="ltr">
+<h1>This link no longer works</h1>
+<p>It may be old or already used. Try signing in from the app first: your email may be confirmed already. If that fails, tap “Contact the developer” on the sign-in page.</p>
+</div>
+</div>
+</main>
+<script>
+// Supabase adds the outcome to the address, and sometimes a sign-in token.
+var outcome = location.search + location.hash;
+if (/[?&#]error(_code)?=/.test(outcome)) {
+  document.getElementById('confirmed').hidden = true;
+  document.getElementById('failed').hidden = false;
+}
+if (outcome) history.replaceState(null, '', location.pathname);
+</script>
+</body>
+</html>
